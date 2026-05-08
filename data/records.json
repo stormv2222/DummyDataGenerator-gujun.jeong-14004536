@@ -1,0 +1,89 @@
+{
+  "next_id": 15,
+  "records": [
+    {
+      "id": 1,
+      "username": "Jack Jones",
+      "email": "flkcec@example.com",
+      "age": "38"
+    },
+    {
+      "id": 2,
+      "username": "Iris Kim",
+      "email": "fypbhk@yahoo.com",
+      "age": "52"
+    },
+    {
+      "id": 3,
+      "username": "Carol Williams",
+      "email": "ckkfqd@outlook.com",
+      "age": "39"
+    },
+    {
+      "id": 4,
+      "username": "Bob Smith",
+      "email": "ozldmr@yahoo.com",
+      "age": "40"
+    },
+    {
+      "id": 5,
+      "username": "Alice Smith",
+      "email": "zvnhfb@outlook.com",
+      "age": "37"
+    },
+    {
+      "id": 6,
+      "name": "Frank Jung",
+      "department": "Product",
+      "level": "Junior"
+    },
+    {
+      "id": 7,
+      "name": "Eve Jung",
+      "department": "Finance",
+      "level": "Mid"
+    },
+    {
+      "id": 8,
+      "name": "Jack Williams",
+      "department": "Product",
+      "level": "Senior"
+    },
+    {
+      "id": 9,
+      "name": "Carol Smith",
+      "department": "Finance",
+      "level": "Junior"
+    },
+    {
+      "id": 10,
+      "name": "Frank Choi",
+      "department": "Design",
+      "level": "Mid"
+    },
+    {
+      "id": 11,
+      "name": "Frank Choi",
+      "department": "HR",
+      "level": "Senior"
+    },
+    {
+      "id": 12,
+      "name": "Eve Kim",
+      "department": "Legal",
+      "level": "Mid"
+    },
+    {
+      "id": 13,
+      "name": "Grace Johnson",
+      "department": "Finance",
+      "level": "Junior"
+    },
+    {
+      "id": 14,
+      "name": "Frank Smith",
+      "department": "Engineering",
+      "level": "Junior"
+    }
+  ]
+}
